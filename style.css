@@ -1,0 +1,125 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+  background: #1e293b;
+  color: white;
+  padding: 15px 20px;
+  font-size: 20px;
+}
+
+/* MAIN LAYOUT */
+.main {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  background: #111827;
+  color: white;
+  padding: 20px;
+}
+
+/* LOGO */
+.logo {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 22px;
+}
+
+/* MENU */
+.menu {
+  list-style: none;
+}
+
+.menu li {
+  position: relative;
+  padding: 12px 20px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background 0.3s ease,color 0.3s ease;
+}
+
+.menu li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 4px;
+  background: #2563eb;
+  transform: scaleY(0);
+  transition: transform 0.3s ease;
+  transform-origin: top;
+}
+
+.menu li:hover::before {
+  transform: scaleY(1);
+}
+
+/* ICONS */
+.menu li i {
+  color: #93c5fd;
+  transition: color 0.3s;
+}
+
+/* HOVER EFFECT */
+.menu li:hover {
+  background: #2563eb;
+  transform: translateX(6px);
+}
+
+.menu li:hover i {
+  color: white;
+}
+
+/* ACTIVE MENU ITEM */
+.menu li.active {
+  background: #2563eb;
+  color: white;
+}
+
+.menu li.active i {
+  color: white;
+}
+
+/* CREATE ACCOUNT BUTTON */
+.create-account {
+  display: inline-block;
+  margin-top: 30px;
+  text-align: center;
+  padding: 10px;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.create-account:hover {
+  background: #1e40af;
+}
+
+/* CONTENT AREA */
+.content {
+  flex: 1;
+  padding: 30px;
+  background: #f1f5f9;
+}
+
+.content h1 {
+  margin-bottom: 10px;
+}
